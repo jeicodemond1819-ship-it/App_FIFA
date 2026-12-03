@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="32" fill="#071028"/>
+  <path d="M32 48h128v96H32z" fill="#0b3d18" stroke="#1fb26b" stroke-width="8"/>
+  <path d="M96 48v96M32 96h128M60 48c18 24 18 72 0 96M132 48c-18 24-18 72 0 96" fill="none" stroke="#d9ffe5" stroke-width="4" opacity=".8"/>
+  <circle cx="96" cy="96" r="20" fill="none" stroke="#d9ffe5" stroke-width="4"/>
+  <text x="96" y="178" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="18" font-weight="700">FCM</text>
+</svg>
